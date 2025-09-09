@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restoran Chileno</title>
+    <style>
+        /* Reset CSS */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Variables CSS */
+        :root {
+            --primary-color: #e67e22; /* Naranja */
+            --secondary-color: #d35400; /* Naranja oscuro */
+            --text-color: #2c3e50; /* Gris oscuro */
+            --background-color: #f8f1e7; /* Beige claro */
+            --font-family: 'Georgia', serif;
+            --border-radius: 12px;
+            --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: var(--font-family);
+            margin: 0 auto;
+            max-width: 1200px;
+            padding: 20px;
+            background-color: var(--background-color);
+            line-height: 1.8; /* Mayor interlineado para mejor legibilidad */
+            color: var(--text-color);
+        }
+
+        /* Cabecera */
+        header {
+            background-color: #e67e22; /* Naranja */
+            color: #fff; /* Texto blanco */
+            padding: 50px;
+            margin: 20px auto;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3.5em; /* Letra grande */
+            margin-bottom: 20px;
+            color: #fff; /* Texto blanco */
+            font-family: 'Arial Black', sans-serif; /* Fuente destacada */
+        }
+
+        header p {
+            font-size: 1.5em; /* Letra grande */
+            color: #fff; /* Texto blanco */
+        }
+
+        /* Contenido Principal */
+        main {
+            background-color: #fff; /* Fondo blanco */
+            padding: 40px;
+            margin: 20px auto;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+
+        main h2 {
+            font-size: 3em; /* Letra grande */
+            color: #d35400; /* Naranja oscuro */
+            margin-bottom: 20px;
+            font-family: 'Arial Black', sans-serif; /* Fuente destacada */
+        }
+
+        main p {
+            font-size: 1.2em; /* Letra grande */
+            color: #555; /* Texto gris oscuro */
+            line-height: 1.8;
+        }
+
+        /* Pie de Página */
+        footer {
+            background-color: #d35400; /* Naranja oscuro */
+            color: #fff; /* Texto blanco */
+            padding: 30px;
+            margin: 20px auto;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 1.2em; /* Letra grande */
+            color: #fff; /* Texto blanco */
+        }
+
+        /* Estilos para las Promociones */
+        #promociones {
+            background-color: #f9e79f; /* Amarillo claro */
+            border: 1px solid #f1c40f; /* Amarillo oscuro */
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin: 20px auto;
+            max-width: 800px;
+        }
+
+        #promociones h2 {
+            font-size: 2.5em; /* Letra grande */
+            color: #d35400; /* Naranja oscuro */
+            text-align: center;
+            margin-bottom: 15px;
+            font-family: 'Arial Black', sans-serif; /* Fuente destacada */
+        }
+
+        #promociones ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        #promociones li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f1c40f;
+            font-size: 1.1em;
+            color: #555; /* Texto gris oscuro */
+        }
+
+        #promociones li:last-child {
+            border-bottom: none;
+        }
+
+        /* Estilos para las Tablas */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: #fff;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+
+        table th, table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        table th {
+            background-color: #e67e22; /* Naranja */
+            color: #fff; /* Texto blanco */
+            font-weight: bold;
+            font-family: 'Arial Black', sans-serif; /* Fuente destacada */
+        }
+
+        table tr:hover {
+            background-color: #f8f9fa; /* Gris claro */
+        }
+
+        /* Diseño Responsivo */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5em;
+            }
+
+            h2 {
+                font-size: 2em;
+            }
+
+            h3 {
+                font-size: 1.5em;
+            }
+
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabecera -->
+    <header>
+        <h1>Restoran Chileno</h1>
+        <p><strong>Denominación Legal:</strong> Restoran Chileno S.A.</p>
+        <p><strong>Descripción:</strong> Ubicado en Santiago, ofrecemos los mejores platos de Chile. <strong>Dirección:</strong> Gran Avenida 1234.</p>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+        <h2>Bienvenidos al Restoran Chileno</h2>
+        <p>Disfruta de los mejores platos típicos de Chile, preparados con ingredientes frescos y auténticos. Nuestro equipo de chefs expertos te garantiza una experiencia única.</p>
+    </main>
+
+    <!-- Sección "Quiénes Somos" -->
+    <section id="quienes-somos">
+        <h2>Quiénes Somos</h2>
+        <p><strong>Restoran Chileno</strong> es un lugar donde el sabor es especial. Ubicados en Santiago, a pasos del metro, nos dedicamos a ofrecer los mejores platos típicos de Chile, preparados con ingredientes frescos y auténticos.</p>
+        <p>Nuestro equipo de chefs expertos asegura una experiencia única para todos nuestros clientes.</p>
+    </section>
+
+    <!-- Sección Promociones Especiales -->
+    <section id="promociones">
+        <h2>Promociones Especiales</h2>
+        <ul>
+            <li><strong>2x1 en Postres</strong> - Del 01/04/2025 al 30/04/2025</li>
+            <li><strong>Descuento del 10% en Bebidas</strong> - Del 01/04/2025 al 15/04/2025</li>
+        </ul>
+    </section>
+
+    <!-- Sección Platos -->
+    <section>
+        <h2>Platos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Plato</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Pastel de Choclo</td>
+                    <td>$100</td>
+                </tr>
+                <tr>
+                    <td>Cazuela de Vacuno</td>
+                    <td>$100</td>
+                </tr>
+                <tr>
+                    <td>Empanadas de Pino</td>
+                    <td>$80</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Sección Bebidas -->
+    <section>
+        <h2>Bebidas</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Bebida</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Mote con Huesillo</td>
+                    <td>$50</td>
+                </tr>
+                <tr>
+                    <td>Vino Tinto Chileno</td>
+                    <td>$50</td>
+                </tr>
+                <tr>
+                    <td>Jugo de Frutas Natural</td>
+                    <td>$40</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Sección Postres -->
+    <section>
+        <h2>Postres</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Postre</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Leche Asada</td>
+                    <td>$100</td>
+                </tr>
+                <tr>
+                    <td>Suspiro Limeño</td>
+                    <td>$100</td>
+                </tr>
+                <tr>
+                    <td>Brazo de Reina</td>
+                    <td>$90</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer>
+        <p>© 2025 Restoran Chileno. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
